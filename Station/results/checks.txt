@@ -1,0 +1,31 @@
+Unity 2022.3.16f1 | OpenGLCore | llvmpipe (LLVM 23.1.5, 256 bits)
+01_First | objects=4 cameras=1 colliders=2 rigidbodies=0
+PASS 01 camera, ground, cube
+02_Light | objects=11 cameras=3 colliders=5 rigidbodies=0
+PASS 02 three displays and light types
+03_Transform | objects=11 cameras=3 colliders=5 rigidbodies=0
+PASS 03 combined Move/Rotate/Resize
+PASS 03 maximum dimension
+PASS 03 minimum dimension
+04_City | objects=493 cameras=2 colliders=44 rigidbodies=0
+PASS 04 facade blocks ray
+06_Mobility | objects=617 cameras=2 colliders=57 rigidbodies=12
+PASS 06 train arrives, stops 8..12 and leaves
+08_Portal | objects=692 cameras=2 colliders=108 rigidbodies=22
+PASS 08 paired trigger gates with separate landing points
+PASS 08 player transfer to room
+PASS 08 wall switch off
+PASS 08 wall switch on
+10_Mechanisms | objects=720 cameras=2 colliders=123 rigidbodies=22
+PASS 10 cabinet closed; item blocked
+PASS 10 open doors and blinds; access granted
+10 parcel delta z = -0.997 m
+PASS 10 parcel displaced by fan in 0.6 s
+12_Yard | objects=821 cameras=2 colliders=188 rigidbodies=43
+12 stones in bed = 12/12; blade delta X = 3.20; brick delta X = 2.82
+PASS 12 gravity and container collisions
+PASS 12 blade moves load
+PASS 12 crane rotation and cable adjustment
+PASS 12 truck and excavator controls
+PASS 8 scene files saved
+PASS 12 final scene re-opened
